@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-001314-A7A7-NormalizedGeneralizedFourCycleExtremalNumberConverges",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "8e85bceaad50f645686287dac1bbb5efcfb03e061a7b2df16af73540db306e2d",
+      "source": {
+        "revision": "dde2b4849b16a0076ce08e88af3c1fcdad5e7372",
+        "path": "README.md",
+        "sha256": "4a72d3be0de8b0545e00813c1b9398b13d1192240fcce601e821f5de196cfc64",
+        "authors": [
+          "Zoltán Füredi"
+        ],
+        "locator": "Füredi (1984), Section 6, p. 167, sentence immediately after the proof of Proposition 6.1. Pikhurko and Verstraëte, Section 1, p. 2 of their 2007 preprint, explicitly state the limit-existence question in uniformity at least four.",
+        "prior_credit": "Zoltán Füredi proved convergence in uniformity three in Proposition 6.1 and asked about the corresponding statement in higher uniformity. Pikhurko and Verstraëte state this question explicitly. Huang, Ma, and Yang’s Theorem 1.2 gives the eventual formula, which yields convergence and gives limit one for every fixed uniformity of at least four."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every fixed integer $t\\ge 4$, does the following sequence converge to a real limit as $n\\to\\infty$?\n$$\\frac{M_t(n)}{\\binom{n}{t-1}}.$$",
+          "title": "Füredi’s convergence question for generalized four-cycle extremal numbers",
+          "value": "The proposition isolates existence of a limiting density. Its real limit is quantified separately for each uniformity."
+        },
+        "zh": {
+          "statement": "对每个固定的整数 $t\\ge 4$，当 $n\\to\\infty$ 时，下面的数列是否收敛到某个实数？\n$$\\frac{M_t(n)}{\\binom{n}{t-1}}.$$",
+          "title": "Füredi 关于广义四圈归一化极值的收敛问题",
+          "value": "命题刻画归一化极值的极限是否存在。每个固定的一致度都有各自量化的实数极限。"
+        }
+      }
+    }
+  }
 }
